@@ -12,6 +12,8 @@ candidates. Mockey Redux isn't a drop-in replacement for Mockey 2.x. The
 [migration guide](docs/migrating-from-2x.md) describes the move, and the
 [deviation register](docs/deviations.md) lists every intended difference in behavior.
 
+Looking for a parsing engine for your iOS app to handle on-device mocking? Take a look at [MockeyReduxKit](https://github.com/dnedrow/MockeyReduxKit).
+
 ## Quick start
 
 Mockey Redux is two programs, and each needs a Java 21 runtime and nothing else:
